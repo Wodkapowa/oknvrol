@@ -1,0 +1,181 @@
+
+body {
+	min-width: 960px;
+	max-width: 100%;	
+	margin: 0px auto;
+	background-color:rgb(238, 238, 238);
+	/*background-image: url("hisa1.jpg");*/
+	
+	/*rgb(238, 238, 238);
+	background-image: url("hisa2.jpg");
+	rgb(208, 210, 212);*/
+	
+	
+}
+header {
+    color: blue;
+    text-align: center;
+
+	background-color:rgb(66,75,82); color:f2f2f2; padding:11px;"	
+    font-size: 10px;
+	color:f2f2f2;	
+	min-width: 960px;
+	max-width: 1000px;
+	margin: 0px auto;
+	font-family:italic;
+	text-decoration: underline;
+	
+
+	}
+
+p {
+    font-family: "Times New Roman";
+    font-size: 15px;
+	color:white;
+}
+
+nav{
+	min-width: 960px;
+	max-width: 1000px;
+	margin: 0px auto;
+	padding:4px;
+}
+#glavni-meni{
+				display: block; /* block*/
+				position: left;
+				margin: 20;
+				padding: 15;
+				min-width: 960px;
+				margin: 0px auto;
+							
+			} 			
+			#glavni-meni li{
+				list-style: none;
+				margin: 5;  /*5*/
+				padding: 0;
+				display: inline-block;
+				width: 230; /* in cm mm pt px wm ex % rem vw vh */
+				position: relative; /*left*/								
+			}			
+			#glavni-meni ul{
+				margin: 0;
+				padding: 0;
+				display: none;
+				position: absolute;				
+			}			
+			#glavni-meni a{
+				color: white;
+				text-decoration: none;
+				display: block;
+				background-color: rgb(244, 129, 30);
+				padding: 15px;
+				text-align: center;
+				border: 1px solid black;
+				
+				
+			}
+			
+			#glavni-meni a:hover{
+				background-color: #ccc;
+			}
+								
+			#glavni-meni li:hover > ul{
+				display: block;
+			}
+			
+			
+			/* 	
+				a:link - a normal, unvisited link
+				a:visited - a link the user has visited
+				a:hover - a link when the user mouses over it
+				a:active - a link the moment it is clicked
+			*/
+
+section {
+  	display: center;		
+ 	width: 100%;
+	min-width: 960px;
+	max-width: 1022px;
+	margin: 0px auto;
+	min-height: 270px;	
+  	text-align: center;	
+	font-size: 10px;	
+    font-family: "Times New Roman";
+    font-size: 20px;
+	color:black;
+	
+	}
+
+
+	
+aside{
+	display: block;
+	list-style-type:none;
+	margin:0;
+	padding:0;
+	border-style: solid;
+    border-color: orange;
+	background-color: lightblue;
+	border-width: 1px;
+	border-bottom-right-radius: 0.5em;
+    border-top-right-radius: 0.5em;
+    border-bottom-left-radius: 0.5em;
+    border-top-left-radius: 0.5em;
+	display:inline-block;
+	width: 150px;
+	text-decoration:none;
+	text-align:center;
+	max-width: 1200px;	
+	
+}
+#sorodno {
+	background-color:#a2c5d6;
+	width:100px; 
+	min-height:300px;
+	float:right;
+	padding:0 20px;	
+	margin: 0px auto;
+	color: white;	
+	font-size:20px;
+	
+}
+#sorodno2 {
+	background-color:rgb(139, 143, 148);
+	min-width:100px; 
+	max-height:190px;
+	float:right;
+	padding:0;	
+	margin: 0px auto;
+	font-size:20px;
+
+	
+}
+footer {
+  	display: block;	
+	width: 100%;
+	min-width: 960px;
+	margin: 0px auto;
+	bottom: 0;		
+	font-size: 0px;					
+	background-color:rgb(66,75,82); color:black;
+    text-align: center; 
+    
+	
+    
+	}	
+
+	article{
+	background-color:rgb(208, 210, 212); color:white; padding:5px;  text-align: center; max-width: 1000px;
+	bottom: 50px;
+	min-width: 960px;
+	color: black;  /*napis kakovostna okna in vrata .. */
+	
+    text-align: center;
+	margin: 0px auto;
+	padding-bottom; 5px;
+	
+	
+
+}
+			
+

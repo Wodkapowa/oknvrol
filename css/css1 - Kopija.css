@@ -1,0 +1,63 @@
+body {
+    background-color: #EBB058;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+	
+}
+
+p {
+    font-family: "Times New Roman";
+    font-size: 20px;
+	color:green;
+}
+#glavni-meni{
+				display: block; /* block*/
+				position: left;
+				margin: 20;
+				padding: 20;
+			} 
+			
+			#glavni-meni li{
+				list-style: none;
+				margin: 5;  /*5*/
+				padding: 0;
+				display: inline-block;
+				width: 120px; /* in cm mm pt px wm ex % rem vw vh */
+				position: relative;
+			}
+			
+			#glavni-meni ul{
+				margin: 0;
+				padding: 0;
+				display: none;
+				position: absolute;
+			}
+			
+			#glavni-meni a{
+				color: white;
+				text-decoration: none;
+				display: block;
+				background-color: #003D66;
+				padding: 5px;
+				text-align: center;
+				border: 2px solid black; /* vrstni red podatkov tukaj ni pomemben (lahko je tudi npr. black solid 1px)*/
+				font-family: 'Lato', sans-serif;
+			}
+			
+			#glavni-meni a:hover{
+				background-color: #ccc;
+			}
+								
+			#glavni-meni li:hover > ul{
+				display: block;
+			}
+			
+			/* 	
+				a:link - a normal, unvisited link
+				a:visited - a link the user has visited
+				a:hover - a link when the user mouses over it
+				a:active - a link the moment it is clicked
+			*/

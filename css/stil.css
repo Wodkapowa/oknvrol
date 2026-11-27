@@ -1,0 +1,518 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:100,300,400,700&subset=latin-ext');
+
+body {
+	font-family: 'Roboto', sans-serif;
+}
+
+header {
+	position: absolute;
+    z-index: 2;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 25px;
+}
+
+
+header.podstran {
+	position: relative;
+	top: 0;
+	background: #fff;
+	padding: 20px 0 0 0;
+}
+
+header .navbar-default {
+    background-color: #000000;
+    border-color: #000000;
+}
+
+header .navbar-default .navbar-brand {
+    color: #wheat;
+	
+}
+
+header .navbar-default .navbar-nav>li>a {
+    color: #wheat;
+	background-color: #F5DEB3;
+}
+		#header .navbar-default .navbar-nav>ul{
+			color: #wheat;
+			background-color: #F5DEB3;
+		}
+
+header .navbar-default .navbar-nav>li>a:focus, header .navbar-default .navbar-nav>li>a:hover {
+    color: #000000;
+	background-color:antiquewhite;
+}
+header .navbar-default .navbar-nav>ul{
+		margin: 0;
+		padding: 0;
+		display: none;
+		position: absolute;		
+}
+
+header .navbar-default .navbar-nav>.active>a, header .navbar-default .navbar-nav>.active>a:focus, header .navbar-default .navbar-nav>.active>a:hover {
+	background-color: #f4cb7e;
+	color: #000000;
+}
+
+.slajder .carousel-caption {
+	bottom: 50px;
+    max-width: 500px;
+    transform: translateX(-50%);
+    left: 50%;
+}
+
+.slajder .carousel-caption h2 {
+	font-size: 50px;
+}
+
+.slajder .carousel-caption p {
+	font-weight: 700;
+}
+
+.sekcija1 {
+	padding: 30px 0;
+}
+
+.sekcija1 .thumbnail {
+	text-align: center;
+}
+
+.sekcija1 .thumbnail .btn {
+	background: #333;
+	border: 1px solid #333;
+}
+
+.sekcija2 {
+	background: #ececec;
+	padding: 30px 0;
+}
+
+.sekcija2 h3 {
+	font-size: 42px;
+}
+
+.sekcija2 p.lead {
+	font-size: 28px;
+}
+
+.sekcija2 p {
+	font-size: 18px;
+    font-weight: 300;
+	text-align: justify;
+}
+
+.sekcija2 .flex {
+	display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sekcija2.bela {
+	background: #fff;
+}
+
+main {
+	padding: 30px 0;
+}
+
+main h1 {
+	margin-top: 10px;
+}
+
+main .list-group .list-group-item a {
+	display: block;
+    width: 100%;
+}
+
+footer {
+	background: #ececec;
+    border-top: 2px dashed #cccccc;
+    padding: 15px 0;
+	position: center;
+}
+
+footer .povezave {
+	float: right;
+}
+
+/* mobilna prilagodljivost */
+@media(max-width: 991px) {
+	header {
+		position: relative;
+		top: 0;
+		left: 0;
+		transform: inherit;
+	}
+	
+	header .navbar-default {
+		margin: 0;
+		padding: 0;
+	}
+	
+	header.podstran {
+		padding: 0;
+	}
+	
+	.slajder .carousel-caption {
+		bottom: 35px;
+		max-width: 100%;
+		transform: inherit;
+		left: 20%;
+	}
+	
+	.sekcija2 {
+		padding: 15px 0;
+	}
+	
+	.sekcija2 .flex {
+		display: block;
+	}
+	
+	.sekcija2 h3 {
+		margin-top: 0;
+	}
+	
+	.sekcija2.bela h3 {
+		margin-top: 15px; 
+	}
+	
+	.sekcija2 img {
+		width: 100%;
+		height: 250px;
+		object-fit: cover;
+	}
+	
+	main {
+		padding: 15px 0;
+	}
+}
+
+@media(max-width: 768px) {
+	.slajder .carousel-caption {
+		display: none;
+	}
+	
+	.sekcija1 {
+		padding: 15px 0 0 0;
+	}
+}
+
+@media(max-width: 400px) {
+	footer {
+		font-size: 12px;
+	}
+	
+}
+.content {
+	/*background-color: #404040;*/
+	width: 800px;
+	margin: 0 auto;
+	padding: 20px 10px;
+	overflow: hidden;
+	border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.photo {
+	border-radius: 6px;
+	border: 1px solid #ccc;
+	width: 175px;
+	height: 300px;
+	margin-top: 10px;
+	margin-left: 10px;
+	float: left;
+	overflow: hidden;
+	position: relative;
+}
+
+.photo-name {
+	/*margin-top: 245px;*/
+	/*padding: 0.5em;*/
+	text-align: center;
+	background-color: #f4cb7e;
+	/*background-color: #666666;*/
+        position: absolute; 
+        bottom: 1px; 
+        width: 100%;
+}
+.content1 {
+	/*background-color: #404040;*/
+	width: 800px;
+	margin: 0 auto;
+	padding: 20px 10px;
+	overflow: hidden;
+	border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.photo1 {
+	border-radius: 6px;
+	border: 1px solid #ccc;
+	width: 175px;
+	height: 200px;
+	margin-top: 10px;
+	margin-left: 10px;
+	float: left;
+	overflow: hidden;
+	position: relative;
+}
+
+.photo-name1 {
+	/*margin-top: 245px;*/
+	/*padding: 0.5em;*/
+	text-align: center;
+	background-color: #f4cb7e;
+	/*background-color: #666666;*/
+        position: absolute; 
+        bottom: 0.1px; 
+        width: 100%;
+}
+.content2 {
+	/*background-color: #404040;*/
+	width: 800px;
+	margin: 0 auto;
+	padding: 20px 10px;
+	overflow: hidden;
+	border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.photo2 {
+	border-radius: 6px;
+	border: 1px solid #ccc;
+	width: 350px;
+	height: 250px;
+	margin-top: 10px;
+	margin-left: 10px;
+	float: left;
+	overflow: hidden;
+	position: relative;
+}
+
+.photo-name2 {
+	/*margin-top: 245px;*/
+	/*padding: 0.5em;*/
+	text-align: center;
+	background-color: #f4cb7e;
+	/*background-color: #666666;*/
+        position: absolute; 
+        bottom: 0.1px; 
+        width: 100%;
+}
+
+.content3 {
+	/*background-color: #404040;*/
+	width: 800px;
+	margin: 0 auto;
+	padding: 20px 10px;
+	overflow: hidden;
+	border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.photo3 {
+	border-radius: 6px;
+	border: 1px solid #ccc;
+	width: 150px;
+	height: 265px;
+	margin-top: 10px;
+	margin-left: 10px;
+	float: left;
+	overflow: hidden;
+	position: relative;
+}
+
+.photo-name3 {
+	/*margin-top: 245px;*/
+	/*padding: 0.5em;*/
+	text-align: center;
+	background-color: #f4cb7e;
+	/*background-color: #666666;*/
+        position: absolute; 
+        bottom: 0.1px; 
+        width: 100%;
+}
+
+.content4 {
+	/*background-color: #404040;*/
+	width: 800px;
+	margin: 0 auto;
+	padding: 20px 10px;
+	overflow: hidden;
+	border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.photo4 {
+	border-radius: 6px;
+	border: 1px solid #ccc;
+	width: 125px;
+	height: 250px;
+	margin-top: 10px;
+	margin-left: 10px;
+	float: left;
+	overflow: hidden;
+	position: relative;
+}
+
+.photo-name4 {
+	/*margin-top: 245px;*/
+	/*padding: 0.5em;*/
+	text-align: center;
+	background-color: #f4cb7e;
+	/*background-color: #666666;*/
+        position: absolute; 
+        bottom: 0.1px; 
+        width: 100%;
+}
+
+.content5 {
+	/*background-color: #404040;*/
+	width: 800px;
+	margin: 0 auto;
+	padding: 20px 10px;
+	overflow: hidden;
+	border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.photo5 {
+	border-radius: 6px;
+	border: 1px solid #ccc;
+	width: 200px;
+	height: 220px;
+	margin-top: 10px;
+	margin-left: 10px;
+	float: left;
+	overflow: hidden;
+	position: relative;
+}
+
+.photo-name5 {
+	/*margin-top: 245px;*/
+	/*padding: 0.5em;*/
+	text-align: center;
+	background-color: #f4cb7e;
+	/*background-color: #666666;*/
+        position: absolute; 
+        bottom: 0.1px; 
+        width: 100%;
+}
+.content6 {
+	/*background-color: #404040;*/
+	width: 800px;
+	margin: 0 auto;
+	padding: 20px 10px;
+	overflow: hidden;
+	border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.photo6 {
+	border-radius: 6px;
+	border: 1px solid #ccc;
+	width: 150px;
+	height: 230px;
+	margin-top: 10px;
+	margin-left: 10px;
+	float: left;
+	overflow: hidden;
+	position: relative;
+}
+
+.photo-name6 {
+	/*margin-top: 245px;*/
+	/*padding: 0.5em;*/
+	text-align: center;
+	background-color: #f4cb7e;
+	/*background-color: #666666;*/
+        position: absolute; 
+        bottom: 0.1px; 
+        width: 100%;
+}
+.column1{	
+	font-size: 14px;
+	color: rgb(51, 62, 70);
+	font-weight: bold;
+	width: 120px;
+	display: inline-block;
+	float: left;
+	text-align: right;
+	padding: 9px 15px 0 0;
+	}
+.column2{	
+	width: auto;
+	float: left;
+	display: inline-block;
+	color: rgb(51, 62, 70);
+	font-size: 14px;
+}
+.cbxGroup{
+display: block;
+font-size: 14px;
+color: rgb(51, 62, 70);
+width: auto;
+padding: 9px;
+}
+#myBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background-color: #f4cb7e;
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  background-color: #555;
+}
+
+#glavni-meni{
+			} 			
+			#glavni-meni ul{
+				margin: 0;
+				padding: 0;
+				display: none;
+				position: absolute;		
+			    background-color: #F5DEB3;
+				border: 1px solid black;
+			}			
+			#glavni-meni a{
+				color: black;
+				text-decoration: none;
+				display: block;
+				background-color: #wheat;
+				padding: 15px;
+				text-align: center;
+				
+			}
+			
+			#glavni-meni a:hover{
+				display: block;
+				background-color: #antiquewhite;
+			}
+								
+			#glavni-meni li:hover > ul{
+				display: block;
+				background-color: #antiquewhite;
+			}
+			#glavni-meni ul>li>ul>a:hover{
+				display: block;
+				background-color: #antiquewhite;	
+			}
+		
+			
+			
+			/* 	
+				a:link - a normal, unvisited link
+				a:visited - a link the user has visited
+				a:hover - a link when the user mouses over it
+				a:active - a link the moment it is clicked
+			*/
